@@ -55,6 +55,19 @@
             </div>
           </div>
         </div>
+        <div class="admin-segment">
+          <h2>Organisation</h2>
+          <div class="admin-segment-list">
+            <div class="admin-segment-list-element">
+              <h3>Organigram</h3>
+              <PolaroidPhoto src="/img/organigramm.webp"/>
+            </div>
+            <div class="admin-segment-list-element">
+              <h3>Statuten</h3>
+              <File src="/files/03.05.2026 Statuten Pfadi Schenkenberg.pdf"/>
+            </div>
+          </div>
+        </div>
         <div class="admin-segment something-missing">
           <p>Etwas fehlt oder ist falsch?</p>
           <FancyLink to="mailto:it@pfadischenkenberg.ch">Schreib uns eine Mail</FancyLink>
