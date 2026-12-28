@@ -34,17 +34,14 @@ const stages = [
     email: "woelfli@pfadischenkenberg.ch",
     image: {
       src: "/img/leitungsteam-woelfli.jpg",
-      alt: "Leitungsteam der Wölflistufe der Pfadi Schenkenberg 2026 im Planungsweekend 2025",
-      description: "Wölflileitungsteam 2026"
+      alt: "Leitungsteam der Wölflistufe der Pfadi Schenkenberg 2027 im Planungsweekend 2026",
+      description: "Wölflileitungsteam 2027"
     },
     leaders: {
       label: "Stufenleitung",
       list: [{
-        name: "Isabel Nwose",
-        vulgo: "Kassiopeia"
-      }, {
-        name: "Enea Lazzari",
-        vulgo: "Twig"
+        name: "William Ferahkal",
+        vulgo: "Sárkány"
       }]
     },
     calendar: {
@@ -67,14 +64,14 @@ Wir freuen uns auf dich!`
     email: "pfadi@pfadischenkenberg.ch",
     image: {
       src: "/img/leitungsteam-pfadi.jpg",
-      alt: "Leitungsteam der Pfadistufe der Pfadi Schenkenberg 2026 im Planungsweekend 2025",
-      description: "Pfadileitungsteam 2026"
+      alt: "Leitungsteam der Pfadistufe der Pfadi Schenkenberg 2027 im Planungsweekend 2026",
+      description: "Pfadileitungsteam 2027"
     },
     leaders: {
       label: "Stufenleitung",
       list: [{
-        name: "Emma Werthemann",
-        vulgo: "Malaika"
+        name: "Josefa Schweizer",
+        vulgo: "Katara"
       }]
     },
     calendar: {
