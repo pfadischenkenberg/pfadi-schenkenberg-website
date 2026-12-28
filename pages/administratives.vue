@@ -124,11 +124,11 @@ const contacts: Array<Contact> = [
       name: "Zora Landolt",
       vulgo: "Guarda"
     }]
-  }, {/*
+  }, {
     leaderTitle: "APV-Verantwortlich",
     email: "apv@pfadischenkenberg.ch",
-    leaders: [{name: "Tim Purtschert", vulgo: "Chirpa"}]
-  }, {*/
+    leaders: [{name: "Michel Häusermann", vulgo: "Bosko"}]
+  }, {
     leaderTitle: "Abteilungsleitung",
     email: "abteilung@pfadischenkenberg.ch",
     leaders: [{name: "Joshua Dunkel", vulgo: "Hauro"}, {name: "Jara Senn", vulgo: "Mononoke"}]
