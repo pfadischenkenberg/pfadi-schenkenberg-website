@@ -106,24 +106,15 @@ const contacts: Array<Contact> = [
   {
     leaderTitle: "Stufenleitung Wölfli",
     email: "woelfli@pfadischenkenberg.ch",
-    leaders: [{
-      name: "Isabel Nwose",
-      vulgo: "Kassiopeia"
-    }, {
-      name: "Enea Lazzari",
-      vulgo: "Twig"
-    }]
+    leaders: [{name: "William Ferahkal", vulgo: "Sárkány"}]
   }, {
     leaderTitle: "Stufenleitung Pfadi",
     email: "pfadi@pfadischenkenberg.ch",
-    leaders: [{name: "Emma Werthemann", vulgo: "Malaika"}]
+    leaders: [{name: "Josefa Schweizer", vulgo: "Katara"}]
   }, {
     leaderTitle: "Stufenleitung Pio",
     email: "pio@pfadischenkenberg.ch",
-    leaders: [{
-      name: "Zora Landolt",
-      vulgo: "Guarda"
-    }]
+    leaders: [{name: "Zora Landolt", vulgo: "Guarda"}]
   }, {
     leaderTitle: "APV-Verantwortlich",
     email: "apv@pfadischenkenberg.ch",
@@ -131,7 +122,10 @@ const contacts: Array<Contact> = [
   }, {
     leaderTitle: "Abteilungsleitung",
     email: "abteilung@pfadischenkenberg.ch",
-    leaders: [{name: "Joshua Dunkel", vulgo: "Hauro"}, {name: "Jara Senn", vulgo: "Mononoke"}]
+    leaders: [
+      {name: "Jara Senn", vulgo: "Mononoke"},
+      {name: "Emma Werthemann", vulgo: "Malaika"}
+    ]
   }];
 </script>
 
