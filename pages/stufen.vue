@@ -34,17 +34,14 @@ const stages = [
     email: "woelfli@pfadischenkenberg.ch",
     image: {
       src: "/img/leitungsteam-woelfli.jpg",
-      alt: "Leitungsteam der Wölflistufe der Pfadi Schenkenberg 2026 im Planungsweekend 2025",
-      description: "Wölflileitungsteam 2026"
+      alt: "Leitungsteam der Wölflistufe der Pfadi Schenkenberg 2027 im Planungsweekend 2026",
+      description: "Wölflileitungsteam 2027"
     },
     leaders: {
       label: "Stufenleitung",
       list: [{
-        name: "Isabel Nwose",
-        vulgo: "Kassiopeia"
-      }, {
-        name: "Enea Lazzari",
-        vulgo: "Twig"
+        name: "William Ferahkal",
+        vulgo: "Sárkány"
       }]
     },
     calendar: {
@@ -67,14 +64,14 @@ Wir freuen uns auf dich!`
     email: "pfadi@pfadischenkenberg.ch",
     image: {
       src: "/img/leitungsteam-pfadi.jpg",
-      alt: "Leitungsteam der Pfadistufe der Pfadi Schenkenberg 2026 im Planungsweekend 2025",
-      description: "Pfadileitungsteam 2026"
+      alt: "Leitungsteam der Pfadistufe der Pfadi Schenkenberg 2027 im Planungsweekend 2026",
+      description: "Pfadileitungsteam 2027"
     },
     leaders: {
       label: "Stufenleitung",
       list: [{
-        name: "Emma Werthemann",
-        vulgo: "Malaika"
+        name: "Josefa Schweizer",
+        vulgo: "Katara"
       }]
     },
     calendar: {
@@ -115,7 +112,7 @@ Auch die SoLas sind für die Pios etwas Spezielles. In der Vergangenheit machten
 Wenn die Pios kein eigenes Programm haben, können sie immer auch an den regulären Anlässen der Pfadi-Stufe teilnehmen.`
     }
   },
-  /*{
+  {
     title: "Der APV",
     targetGroup: "Altpfadfinder*innenverein",
     email: "apv@pfadischenkenberg.ch",
@@ -127,8 +124,8 @@ Wenn die Pios kein eigenes Programm haben, können sie immer auch an den regulä
     leaders: {
       label: "APV-Verantwortlicher",
       list: [{
-        name: "Tim Purtschert",
-        vulgo: "Chirpa"
+        name: "Michel Häusermann",
+        vulgo: "Bosko"
       }]
     },
     calendar: {
@@ -137,10 +134,9 @@ Wenn die Pios kein eigenes Programm haben, können sie immer auch an den regulä
     text: {
       intro: "Der APV ist ein wichtiges Organ in der Vereinsstruktur des Schenkenbergs. Ehemalige Leitpersonen können weiterhin über die aktuellen Geschehnisse des Pfadialltags informiert oder miteinbezogen werden.",
       main: `Sie erhalten nicht nur den «Pfadi Schenkenberg Newsletter», sondern werden auch zu speziellen Aktivitäten wie dem Besuchstag oder dem Jahresabschluss eingeladen. Zusätzlich wird einmal im Jahr ein APV-Anlass organisiert, an dem Jung und Alt zusammenkommt und mit spassigen Spielen oder interessanten Gesprächen die Zeit verbringt.<br/><br/>
-Der APV ist auch eine wichtige finanzielle Stütze für den Verein und kann das aktive Leitungsteam bei Herausforderungen unterstützen. Mit dem APV eröffnet sich ein grosses Netzwerk an erfahrenen und motivierten Schenkenbergler:innen, die sich gerne bei Problemen anbieten.<br/><br/>
-Zurzeit steht der APV in einer Überarbeitungsphase und soll wieder aktiver belebt werden. Vor allem Lücken in der Kontaktdatensammlung sollen gefüllt werden. Bei Fragen oder fehlenden Kontakten, könnt ihr euch gerne bei Chirpa melden.`
+Der APV ist auch eine wichtige finanzielle Stütze für den Verein und kann das aktive Leitungsteam bei Herausforderungen unterstützen. Mit dem APV eröffnet sich ein grosses Netzwerk an erfahrenen und motivierten Schenkenbergler:innen, die sich gerne bei Problemen anbieten.`
     }
-  }*/
+  }
 ];
 </script>
 
